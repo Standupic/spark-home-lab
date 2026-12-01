@@ -1,2 +1,4 @@
-*.env
-.env
+# WireGuard private keys (never commit)
+bootstrap/wireguard-secrets/
+**/laptop.conf
+**/wg0.conf

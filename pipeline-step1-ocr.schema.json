@@ -1,0 +1,64 @@
+{
+  "title": "InvoiceOCRFlatRows",
+  "description": "Шаг 1: только OCR строк накладной. Без product_type_id и groups.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "supply_invoice_number",
+    "supply_invoice_datetime",
+    "rows"
+  ],
+  "properties": {
+    "supply_invoice_number": {
+      "type": "integer",
+      "description": "Номер накладной"
+    },
+    "supply_invoice_datetime": {
+      "type": "string",
+      "description": "Дата/время как на документе, лучше ISO 8601 если читается"
+    },
+    "currency": {
+      "type": "string",
+      "enum": ["RUB", "USD", "EUR"],
+      "description": "Валюта документа, обычно RUB"
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "raw_name", "imei", "price", "qty"],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Номер строки таблицы сверху вниз с 1"
+          },
+          "raw_name": {
+            "type": "string",
+            "description": "Наименование ДОСЛОВНО как в накладной"
+          },
+          "imei": {
+            "type": "string",
+            "description": "Значение столбца IMEI как есть; если пусто — \"\" или \"-\""
+          },
+          "price": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Цена за единицу"
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Количество"
+          },
+          "sum": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Сумма строки, если видна; иначе price*qty"
+          }
+        }
+      }
+    }
+  }
+}

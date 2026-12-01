@@ -11,12 +11,12 @@ data:
           model: openai/gemma
           api_base: http://gemma.inference.svc.cluster.local:8080/v1
           api_key: not-needed
-          max_tokens: 8192
+          max_tokens: 32768
       - model_name: qwen-3.6
         litellm_params:
           model: openai/qwen
           api_base: http://qwen.inference.svc.cluster.local:8081/v1
           api_key: not-needed
-          max_tokens: 16384
+          max_tokens: 32768
     general_settings:
       master_key: sk-admin-spark-001

@@ -18,7 +18,7 @@ spec:
       containers:
         - name: litellm
           image: litellm/litellm:latest
-          imagePullPolicy: Always
+          imagePullPolicy: IfNotPresent
           args:
             - "--config"
             - "/app/config/config.yaml"

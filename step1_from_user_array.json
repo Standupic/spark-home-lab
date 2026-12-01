@@ -1,0 +1,527 @@
+{
+  "supply_invoice_number": null,
+  "supply_invoice_datetime": "",
+  "currency": "RUB",
+  "rows": [
+    {
+      "id": 1,
+      "raw_name": "Air 7 11 128GB Blue WIFI MC9X4",
+      "imei": "SMW7MH3W29M",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 2,
+      "raw_name": "Air 7 11 128GB Blue WIFI MC9X4",
+      "imei": "SKV669DWCD6",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 3,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SFQ6J7MWRVG",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 4,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SLQJL6F290Q",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 5,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SMH7H2KVKJX",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 6,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SDT6MNF7QK5",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 7,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SM34CRG03YG",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 8,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SM4JVNDXWR5",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 9,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SGPC6H9171J",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 10,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SD9LG2H32N7",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 11,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SKYF2K7YG57",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 12,
+      "raw_name": "Air 7 11 128GB Purple WIFI MCA04",
+      "imei": "SCRWF6CJWGD",
+      "price": 40400,
+      "qty": 1,
+      "sum": 40400
+    },
+    {
+      "id": 13,
+      "raw_name": "Air 7 11 128GB Space Gray WIFI MC9W4",
+      "imei": "SGGJF0X3WC3",
+      "price": 40800,
+      "qty": 1,
+      "sum": 40800
+    },
+    {
+      "id": 14,
+      "raw_name": "Air 7 11 128GB Space Gray WIFI MC9W4",
+      "imei": "SF0KV7KD2XY",
+      "price": 40800,
+      "qty": 1,
+      "sum": 40800
+    },
+    {
+      "id": 15,
+      "raw_name": "Air 7 11 128GB Space Gray WIFI MC9W4",
+      "imei": "SCG9LQYYXDY",
+      "price": 40800,
+      "qty": 1,
+      "sum": 40800
+    },
+    {
+      "id": 16,
+      "raw_name": "Air 7 11 128GB Space Gray WIFI MC9W4",
+      "imei": "SH2DQX005QG",
+      "price": 40800,
+      "qty": 1,
+      "sum": 40800
+    },
+    {
+      "id": 17,
+      "raw_name": "Air 7 11 128GB Space Gray WIFI MC9W4",
+      "imei": "SDXVW0042WC",
+      "price": 40800,
+      "qty": 1,
+      "sum": 40800
+    },
+    {
+      "id": 18,
+      "raw_name": "Air 7 11 256GB Starlight 5G MCG24",
+      "imei": "SMQKWC2RWF9",
+      "price": 67800,
+      "qty": 1,
+      "sum": 67800
+    },
+    {
+      "id": 19,
+      "raw_name": "Air 7 11 256GB Starlight WIFI MCA44",
+      "imei": "SLNPM6JN47P",
+      "price": 50000,
+      "qty": 1,
+      "sum": 50000
+    },
+    {
+      "id": 20,
+      "raw_name": "Air 7 11 256GB Starlight WIFI MCA44",
+      "imei": "SKN7Y4RXF29",
+      "price": 50000,
+      "qty": 1,
+      "sum": 50000
+    },
+    {
+      "id": 21,
+      "raw_name": "AirPods Pro 3 MFHP4",
+      "imei": "-",
+      "price": 19950,
+      "qty": 50,
+      "sum": 997500
+    },
+    {
+      "id": 22,
+      "raw_name": "Airpods 4 USB-C MXP63",
+      "imei": "-",
+      "price": 8600,
+      "qty": 48,
+      "sum": 412800
+    },
+    {
+      "id": 23,
+      "raw_name": "Apple Pencil Pro MX2D3",
+      "imei": "-",
+      "price": 9150,
+      "qty": 30,
+      "sum": 274500
+    },
+    {
+      "id": 24,
+      "raw_name": "Apple Pencil USB-C MUWA3",
+      "imei": "-",
+      "price": 6050,
+      "qty": 13,
+      "sum": 78650
+    },
+    {
+      "id": 25,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SLT2VT9QC6D",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 26,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SK2LDW3HM9D",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 27,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SDXW36KTHVH",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 28,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SMLYJ0QWX56",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 29,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SGFWT790QHJ",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 30,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SG6PJXJ1WLQ",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 31,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SLH463WDV90",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 32,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SFH024XLDW1",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 33,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SK16WJX6FWJ",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 34,
+      "raw_name": "IPad 11 256 Silver WIFI 2025 MD4G4",
+      "imei": "SG5XKWCFJ9J",
+      "price": 35500,
+      "qty": 1,
+      "sum": 35500
+    },
+    {
+      "id": 35,
+      "raw_name": "MC6A4 Air 13 Starlight (M4, 24GB, 512GB) 2025",
+      "imei": "SK4F706L5VY",
+      "price": 107300,
+      "qty": 1,
+      "sum": 107300
+    },
+    {
+      "id": 36,
+      "raw_name": "MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025",
+      "imei": "SF16FX909VQ",
+      "price": 108600,
+      "qty": 1,
+      "sum": 108600
+    },
+    {
+      "id": 37,
+      "raw_name": "MC6C4 Air 13 Midnight (M4, 24GB, 512GB) 2025",
+      "imei": "SCCWPGHXDXK",
+      "price": 108600,
+      "qty": 1,
+      "sum": 108600
+    },
+    {
+      "id": 38,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SD6CJQ296QJ",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 39,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SLF4CQ4LDH2",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 40,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SCRX9M3GH4W",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 41,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SLL42MDQG4Q",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 42,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SJCQV722VM6",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 43,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SFGQG9F65Q9",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 44,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SCDX449RQX3",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 45,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SJ2JR62XL74",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 46,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SK9VK2TX41V",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 47,
+      "raw_name": "MC6T4 Air 13 Sky Blue (M4, 16GB, 256GB) 2025",
+      "imei": "SCWXCYNVXL5",
+      "price": 75000,
+      "qty": 1,
+      "sum": 75000
+    },
+    {
+      "id": 48,
+      "raw_name": "MC6U4 Air 13 Sky Blue (M4, 16GB, 512GB) 2025",
+      "imei": "SD45PFV4KD9",
+      "price": 91500,
+      "qty": 1,
+      "sum": 91500
+    },
+    {
+      "id": 49,
+      "raw_name": "MC6U4 Air 13 Sky Blue (M4, 16GB, 512GB) 2025",
+      "imei": "SG2XMWL545N",
+      "price": 91500,
+      "qty": 1,
+      "sum": 91500
+    },
+    {
+      "id": 50,
+      "raw_name": "MC6U4 Air 13 Sky Blue (M4, 16GB, 512GB) 2025",
+      "imei": "SLW72KW6MG9",
+      "price": 91500,
+      "qty": 1,
+      "sum": 91500
+    },
+    {
+      "id": 51,
+      "raw_name": "MC6V4 Air 13 Sky Blue (M4, 24GB, 512GB) 2025",
+      "imei": "SC20V4QT3CC",
+      "price": 107700,
+      "qty": 1,
+      "sum": 107700
+    },
+    {
+      "id": 52,
+      "raw_name": "MC6V4 Air 13 Sky Blue (M4, 24GB, 512GB) 2025",
+      "imei": "SLCMYPJWPGP",
+      "price": 107700,
+      "qty": 1,
+      "sum": 107700
+    },
+    {
+      "id": 53,
+      "raw_name": "MC6V4 Air 13 Sky Blue (M4, 24GB, 512GB) 2025",
+      "imei": "SM0PHV9WN4W",
+      "price": 107700,
+      "qty": 1,
+      "sum": 107700
+    },
+    {
+      "id": 54,
+      "raw_name": "MC7D4 Air 15 Sky Blue (M4, 24GB, 512GB) 2025",
+      "imei": "SHF6HN7MD34",
+      "price": 125500,
+      "qty": 1,
+      "sum": 125500
+    },
+    {
+      "id": 55,
+      "raw_name": "MC7W4 Air 13 Starlight (M2, 16GB, 256GB) 2024",
+      "imei": "SG0W0WM6CXX",
+      "price": 58500,
+      "qty": 1,
+      "sum": 58500
+    },
+    {
+      "id": 56,
+      "raw_name": "MC7W4 Air 13 Starlight (M2, 16GB, 256GB) 2024",
+      "imei": "SHX1QM3PVK4",
+      "price": 58500,
+      "qty": 1,
+      "sum": 58500
+    },
+    {
+      "id": 57,
+      "raw_name": "MC7W4 Air 13 Starlight (M2, 16GB, 256GB) 2024",
+      "imei": "SCWJL2W0NP2",
+      "price": 58500,
+      "qty": 1,
+      "sum": 58500
+    },
+    {
+      "id": 58,
+      "raw_name": "MC654 Air 13 Silver (M4, 24GB, 512GB) 2025",
+      "imei": "SKR9XK14CJP",
+      "price": 108600,
+      "qty": 1,
+      "sum": 108600
+    },
+    {
+      "id": 59,
+      "raw_name": "MC654 Air 13 Silver (M4, 24GB, 512GB) 2025",
+      "imei": "SGC9X4WR454",
+      "price": 108600,
+      "qty": 1,
+      "sum": 108600
+    },
+    {
+      "id": 60,
+      "raw_name": "MC654 Air 13 Silver (M4, 24GB, 512GB) 2025",
+      "imei": "SG3W9JQ1J9R",
+      "price": 108600,
+      "qty": 1,
+      "sum": 108600
+    },
+    {
+      "id": 61,
+      "raw_name": "MGN63 Air 13 Space Gray (M1, 8GB, 256GB) 2020",
+      "imei": "SHXJQ35C01WFV",
+      "price": 49500,
+      "qty": 1,
+      "sum": 49500
+    },
+    {
+      "id": 62,
+      "raw_name": "MGN93 Air 13 Silver (M1, 8GB, 256GB) 2020",
+      "imei": "SHXJQ60181WFY",
+      "price": 49500,
+      "qty": 1,
+      "sum": 49500
+    },
+    {
+      "id": 63,
+      "raw_name": "MGN93 Air 13 Silver (M1, 8GB, 256GB) 2020",
+      "imei": "SHXJQ61731WFY",
+      "price": 49500,
+      "qty": 1,
+      "sum": 49500
+    },
+    {
+      "id": 64,
+      "raw_name": "MGN93 Air 13 Silver (M1, 8GB, 256GB) 2020",
+      "imei": "SHXJQ70M21WFY",
+      "price": 49500,
+      "qty": 1,
+      "sum": 49500
+    },
+    {
+      "id": 65,
+      "raw_name": "MGN93 Air 13 Silver (M1, 8GB, 256GB) 2020",
+      "imei": "SHXJQ61321WFY",
+      "price": 49500,
+      "qty": 1,
+      "sum": 49500
+    }
+  ]
+}

@@ -21,7 +21,7 @@ spec:
       containers:
         - name: node-exporter
           image: quay.io/prometheus/node-exporter:latest
-          imagePullPolicy: Always
+          imagePullPolicy: IfNotPresent
           args:
             - "--path.rootfs=/host"
           ports:

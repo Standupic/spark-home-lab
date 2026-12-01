@@ -18,7 +18,7 @@ spec:
       containers:
         - name: grafana
           image: grafana/grafana:latest
-          imagePullPolicy: Always
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
               protocol: TCP
@@ -28,7 +28,7 @@ spec:
             - name: GF_AUTH_ANONYMOUS_ORG_ROLE
               value: Admin
             - name: GF_SERVER_ROOT_URL
-              value: https://grafana.spark.homelab.lan
+              value: http://192.168.1.184:30300
             - name: GF_SERVER_SERVE_FROM_SUB_PATH
               value: "false"
             - name: GF_PLUGINS_PLUGIN_ADMIN_ENABLED
@@ -73,9 +73,11 @@ metadata:
 spec:
   selector:
     app: grafana
+  type: NodePort
   ports:
     - port: 3000
       targetPort: 3000
+      nodePort: 30300
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim

@@ -14,7 +14,7 @@ metadata:
   namespace: flux-system
 spec:
   interval: 1m
-  url: ssh://git@git.spark.homelab.lan:30022/Homelab/spark-platform-gitops.git
+  url: ssh://git@192.168.1.184:30022/Homelab/spark-platform-gitops.git
   ref:
     branch: master
   secretRef:
